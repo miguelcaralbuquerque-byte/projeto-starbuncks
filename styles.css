@@ -1,0 +1,129 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: "Poppins", sans-serif;
+
+}
+
+
+body {
+  padding-top: 20px;
+  padding-left: 100px;
+  padding-right: 100px;
+  padding-bottom: 100px;
+  background-image: url("IMG\ NOVA/fundo.jpg");
+  background-position: center;
+  background-size: cover;
+
+}
+
+
+
+
+
+.caixa-conteudo {
+  width: 100%;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+
+
+
+
+}
+
+.caixa-textos {
+  width: 100%;
+}
+
+h2 {
+  color: white;
+  font-weight: 600;
+  font-size: 60px;
+  margin-right: 80px;
+
+}
+
+.texto-zero {
+  color: #017143;
+  font-weight: 900;
+  font-size: 70px;
+}
+
+.caixa-paragrafo {
+  font-size: 16px;
+  color: white;
+  margin-right: 100px;
+  width: 60%;
+  padding: 10px;
+}
+
+button {
+  background-color: #017143;
+  color: white;
+  margin-top: 30px;
+  padding: 10px;
+  ;
+  border: none;
+  cursor: pointer;
+  border-radius: 40px;
+
+
+
+}
+
+button:hover {
+  background-color: #014d35;
+  transition: 0.5s;
+  padding: 22px;
+}
+
+.logo {
+  width: 100px;
+}
+
+.caixa-imagem {
+  width: 600px;
+  display: flex;
+  justify-content: center;
+  margin-top: 200px;
+
+}
+
+.copo-principal {
+  width: 340px;
+}
+
+
+.caixa-menu {
+  display: flex;
+  justify-content: center;
+  margin: 400px;
+}
+
+.botao-menu {
+  width: 80px;
+  margin: 10px;
+  cursor: pointer;
+  transition: transform 0.3s ease;
+}
+
+
+.circulo {
+  width: 100vw;
+  height: 100vh;
+  background: #017143;
+  position: absolute;
+  top: 200px;
+  left: 0;
+  clip-path: circle(600px at right 800px);
+    z-index: -1;}
+
+
+.caixa-menu .botao-menu:hover {
+  transform: scale(1.15);
+}
+
+
+  
